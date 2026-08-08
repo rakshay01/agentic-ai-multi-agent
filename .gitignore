@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+.env
+venv/
+.venv/
+
+# Generated output from running the agents -- keep the folders, ignore the contents
+workspace/reports/*
+!workspace/reports/.gitkeep
+workspace/code/*
+!workspace/code/.gitkeep
